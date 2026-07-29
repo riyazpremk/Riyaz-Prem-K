@@ -4,35 +4,26 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=30&duration=3000&pause=800&color=00E5FF&center=true&vCenter=true&width=900&lines=AI+Engineer;Full+Stack+Developer;Machine+Learning+Enthusiast;Medical+Technology+Innovator;Building+Intelligent+Healthcare+Solutions"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,100:6C63FF&height=170&section=header&animation=twinkling"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=170&color=0:00E5FF,100:6C63FF&section=header&animation=twinkling"/>
 
 </div>
 
----
-
-# 🧠 Current Focus
+## 🧠 Current Focus
 
 ```text
 🧠 Artificial Intelligence
-
 🏥 Medical AI & Healthcare Technology
-
 🤖 Machine Learning & Deep Learning
-
 🌐 Full Stack Web Development
-
 📊 Data Analytics & Computer Vision
-
 🚀 Building Intelligent Software
 ```
 
----
-
-# 🚀 Featured Projects
+## 🚀 Featured Projects
 
 ### 🧠 Noise Reduced 3D Brain Tumor Reconstruction
 
-> MRI denoising, segmentation, and interactive 3D tumor reconstruction using advanced medical image processing techniques.
+MRI denoising, segmentation, and interactive 3D tumor reconstruction using advanced medical image processing.
 
 **Tech Stack:** Python • NumPy • Scikit-image • PyVista • 3D Slicer
 
@@ -40,7 +31,7 @@
 
 ### 🩺 AI Assisted Medical Scribe
 
-> AI-powered application that converts doctor–patient conversations into structured SOAP notes using speech recognition and NLP.
+AI-powered application that converts doctor–patient conversations into structured SOAP notes using speech recognition and NLP.
 
 **Tech Stack:** FastAPI • OpenAI Whisper • NLP • Streamlit
 
@@ -48,7 +39,7 @@
 
 ### 🌍 Clean Street
 
-> Full-stack citizen complaint management platform for reporting and tracking public cleanliness issues.
+Full-stack citizen complaint management platform for reporting and tracking public cleanliness issues.
 
 **Tech Stack:** React • Node.js • Express • MongoDB
 
@@ -56,13 +47,13 @@
 
 ### 💼 SkillConnect
 
-> Freelance marketplace platform connecting recruiters and developers with authentication, dashboards, and application tracking.
+Freelance marketplace platform connecting recruiters and developers.
 
 **Tech Stack:** Django • Python • JavaScript • SQLite
 
 ---
 
-# 💻 Tech Arsenal
+## 💻 Tech Arsenal
 
 <div align="center">
 
@@ -72,7 +63,7 @@
 
 ---
 
-# 🤖 AI Core
+## 🤖 AI Core
 
 ```text
 Artificial Intelligence     ███████████████████ 100%
@@ -92,45 +83,53 @@ Research & Innovation       █████████████████�
 
 ---
 
-# 📊 GitHub Analytics
-
----
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=riyazpremk&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=riyazpremk&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=riyazpremk&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=riyazpremk&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
-# 🐍 Contribution Snake
+## 🐍 Contribution Snake
 
-<p align="center">
+> **⚠️ This won't work until you add the Snake GitHub Action.**
 
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
-
-</p>
+```html
+<img src="https://raw.githubusercontent.com/riyazpremk/riyazpremk/output/github-contribution-grid-snake-dark.svg"/>
+```
 
 ---
 
-# 🌐 Connect With Me
+## 🌐 Connect With Me
 
-<p align="center">
-
-<a href="mailto:riyazpremk@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
+<div align="center">
 
 <a href="https://github.com/riyazpremk">
-<img src="https://skillicons.dev/icons?i=github"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://linkedin.com/in/riyaz-prem">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
+<a href="https://www.linkedin.com/in/riyaz-prem/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-</p>
+<a href="mailto:riyazpremk@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
@@ -138,9 +137,9 @@ Research & Innovation       █████████████████�
 
 ## 💭 Philosophy
 
-> **"Every line of code should solve a real problem"**
+> **"Every line of code should solve a real problem."**
 
-### ⭐ Thanks for visiting my profile ⭐
+### ⭐ Thanks for visiting my profile! ⭐
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=170&section=footer&color=0:6C63FF,100:00E5FF"/>
 
